@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.vanxa.com/favicon.ico" alt="Vanxa" width="80" />
+  <img src="vanxa-logo.png" alt="Vanxa" width="80" />
 </p>
 
 <h1 align="center">Vanxa</h1>
